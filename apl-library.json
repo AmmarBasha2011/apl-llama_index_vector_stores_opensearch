@@ -1,20 +1,20 @@
 {
-  "name": "llama_index_vector_stores_opensearch",
-  "package": "llama-index-vector-stores-opensearch",
-  "version": "1.0.0",
-  "title": "مكتبة llama_index_vector_stores_opensearch — مكتبة llama_index للغة APL للغة APL",
-  "description": "مكتبة llama_index للغة APL. كلمات عربية للغة APL تلف حزمة llama_index.",
-  "entry": "llama_index_vector_stores_opensearch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "llama-index-vector-stores-opensearch"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "llama_index_vector_stores_opensearch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-llama_index_vector_stores_opensearch"
+ "name": "llama_index_vector_stores_opensearch",
+ "package": "llama-index-vector-stores-opensearch",
+ "version": "1.0.0",
+ "title": "مكتبة llama_index_vector_stores_opensearch للغة APL",
+ "description": "مكتبة llama_index للغة APL. كلمات عربية للغة APL تلف حزمة llama_index.",
+ "entry": "llama_index_vector_stores_opensearch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "llama-index-vector-stores-opensearch"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "llama_index_vector_stores_opensearch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-llama_index_vector_stores_opensearch"
 }
